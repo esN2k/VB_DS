@@ -1,33 +1,13 @@
-# VB_DS - Kar Tahmini Veri Bilimi Projesi
+# VB Data Science Workspace
 
-Bu proje SampleSuperstore verisiyle kar (Profit) tahmini yapar.
-Amac: veriyi temizlemek, ozellik uretmek, modeli egitmek ve raporlamak.
+A comprehensive data engineering and analysis environment utilized for executing structured data transformations and exploratory data analysis (EDA).
 
-## Hizli Baslangic
+## 🚀 Environment & Tools
+- **Core Analytics**: Heavy utilization of **Jupyter Notebooks** for interactive rapid prototyping.
+- **Data Manipulation**: Built with **Pandas** and **NumPy** to handle large-scale datasets, cleaning, and preprocessing workflows.
+- **Visualization**: Exploratory insights visually mapped to guide data decisions.
 
-```powershell
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-python -m src.run_pipeline
-```
-
-## Juri Demosu
-
-```powershell
-streamlit run src/app_streamlit.py
-```
-
-## Ham Veri
-
-- `data/raw/SampleSuperstore.csv`
-
-## Uretilen Ciktilar
-
-- `data/processed/clean.csv`
-- `reports/data_summary.txt`
-- `reports/metrics.csv`
-- `reports/metrics_full.csv`
-- `reports/metrics_no_geo.csv`
-- `reports/top10_importance.csv`
-- `reports/figures/` (opsiyonel)
+## 📊 Key Highlights
+- **Data Transformation**: End-to-end cleaning pipelines demonstrating a strong understanding of missing data imputation and structural formatting.
+- **Statistical Analysis**: Deep-dive exploratory correlations utilized to inform downstream machine learning pipeline requirements.
+- **Reproducible Research**: Cell-by-cell structural integrity allowing technical stakeholders to verify mathematical and logical flows.
