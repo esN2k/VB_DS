@@ -2,6 +2,8 @@
 
 Cleans the Superstore sample sales data (9,994 rows) and compares two models that predict the profit of an order line. The written report and slides are in Turkish.
 
+Status: finished data project. The data is a public sample set, so the results say nothing about a real shop.
+
 ## Results
 
 One train/test split with seed 42:
